@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Effective date:** 19 May 2026
+**Effective date:** 29 December 2026
 
 This Privacy Policy describes how Kreedae ("we", "us", or "our") collects, uses, and shares information when you use our mobile application (the "App").
 
@@ -12,7 +12,7 @@ By using the App, you agree to the collection and use of information in accordan
 
 When you create an account or use certain features, we may collect:
 
-- **Account information:** email address, display name, and profile photo (when provided through Google Sign-In, Sign in with Apple, or email registration).
+- **Account information:** email address, display name, and profile photo (when provided through Google Sign-In, Sign in with Apple, or email registration, or when you upload one yourself). Your display name and profile photo are visible to other players in rooms, leaderboards, and on your profile.
 - **Gameplay and social data:** game statistics, scores, friends list, room participation, and in-game display names used in multiplayer sessions.
 - **Support communications:** information you send when you contact us for help or feedback.
 
@@ -32,10 +32,12 @@ When you use the App, we and our service providers may automatically collect:
 The App may request access to:
 
 - **Camera:** to scan QR codes when joining game rooms. Camera images are processed on your device for scanning; we do not use the camera for any other purpose.
+- **Microphone:** Rewind records a voice take on your device so the game can play it backwards. The recording is not uploaded and is deleted when the turn ends.
+- **Photos:** if you choose to add a profile photo, you pick one image from your photo library. We only receive the image you select. It is uploaded to Google Firebase Storage and shown to other players. You can replace or remove it from your profile, and uploaded photos are deleted when you delete your account.
 
 The App may use device motion sensors (for example, accelerometer) for certain game mechanics. This data is processed on your device and is not used to identify you.
 
-We do not access your photo library, microphone, contacts, or precise location.
+We do not access your contacts or precise location.
 
 ## 2. How We Use Information
 
@@ -54,7 +56,7 @@ The App uses third-party services that process data on our behalf. These provide
 
 | Service | Purpose |
 |--------|---------|
-| **Google Firebase** (Authentication, Cloud Firestore, Realtime Database, Cloud Functions) | Account sign-in, user profiles, multiplayer game state, and backend logic |
+| **Google Firebase** (Authentication, Cloud Firestore, Realtime Database, Cloud Functions, Cloud Storage, Google Analytics) | Account sign-in, user profiles, multiplayer game state, backend logic, and aggregated usage measurement (for example first open and session start) |
 | **Google Sign-In** | Optional sign-in with your Google account |
 | **Sign in with Apple** | Optional sign-in with your Apple ID (on Apple devices) |
 | **Google AdMob** | Displaying advertisements in the Android and iOS apps |
@@ -62,11 +64,11 @@ The App uses third-party services that process data on our behalf. These provide
 | **Google Play Billing** | Processing subscriptions on Android |
 | **Apple In-App Purchase** | Processing subscriptions on iOS |
 
-We do **not** currently use Firebase Analytics or Firebase Crashlytics in this App.
+The App uses **Google Analytics for Firebase** to measure app usage. We do not send your email, display name, or account ID to Analytics as a user identifier. We do **not** currently use Firebase Crashlytics.
 
 Third-party privacy policies:
 
-- Google: https://policies.google.com/privacy
+- Google: https://policies.google.com/privacy  
 - Apple: https://www.apple.com/legal/privacy/
 
 ## 4. Advertising
@@ -77,7 +79,7 @@ On the **web version**, ads may appear in a full-screen overlay between game ses
 
 You can limit personalized advertising by:
 
-- **Web:** Your browser's privacy or cookie settings, and [Google's Ads Settings](https://adssettings.google.com).
+- **Web:** Your browser’s privacy or cookie settings, and [Google’s Ads Settings](https://adssettings.google.com).
 - **iOS:** Settings → Privacy & Security → Tracking (and/or Apple Advertising settings).
 - **Android:** Settings → Google → Ads → Opt out of Ads Personalization.
 
@@ -93,7 +95,7 @@ Purchase history and subscription status may be verified through our backend (Fi
 - Some data is stored locally on your device using on-device storage.
 - We retain information as long as needed to provide the App, comply with legal obligations, resolve disputes, and enforce our agreements. You may request deletion of your account data by contacting us.
 
-## 7. Children's Privacy
+## 7. Children’s Privacy
 
 The App is not directed at children under 13 (or the minimum age required in your jurisdiction). We do not knowingly collect personal information from children under this age. If you believe a child has provided us personal information, contact us and we will take steps to delete it.
 
@@ -110,7 +112,7 @@ To exercise these rights, contact us using the details below. We may need to ver
 - Sign out of your account in the App.
 - **Delete your account** in the App: open **Profile** → **Delete account**, confirm by typing DELETE. This permanently removes your account and associated profile data from our systems.
 - For help with deletion, contact us at info@ezigboe.com.
-- Adjust camera and advertising settings in your device system settings.
+- Adjust camera, microphone, photo, and advertising settings in your device system settings.
 
 **Subscriptions:** Premium subscriptions purchased through the App Store or Google Play must be cancelled separately in your Apple ID or Google Play account settings; deleting your app account does not automatically cancel an active subscription.
 
@@ -128,5 +130,5 @@ We may update this Privacy Policy from time to time. We will revise the "Effecti
 
 If you have questions about this Privacy Policy or our data practices, contact us:
 
-**Ezigboe**
+**Ezigboe**  
 Email: info@ezigboe.com
